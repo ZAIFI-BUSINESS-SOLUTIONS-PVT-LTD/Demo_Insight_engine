@@ -14,6 +14,8 @@ from src.phase1 import merge_data
 from src.config import Config
 from src.utils.logger import setup_logger
 
+import utils.transport
+import utils.session
 logger = setup_logger("Case1Runner")
 
 def verify_file(path):
